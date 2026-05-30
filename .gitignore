@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+
+backend/target/
+backend/build/
+backend/.m2/
+
+mobile/node_modules/
+mobile/dist/
+.expo/
+
+*.log

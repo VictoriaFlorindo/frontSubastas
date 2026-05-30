@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "BidVault",
+    "slug": "bidvault",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "bidvault",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#efe8d3"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
